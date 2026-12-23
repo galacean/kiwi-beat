@@ -1,5 +1,17 @@
 # 快速開始
 
+## 一句話安裝技能並產生動畫
+
+把下面這句話傳給 Codex、Claude Code 或其他能連網並執行本機指令的 Agent。無須準備素材或另設模型金鑰。
+
+```plaintext
+請安裝 https://github.com/galacean/kiwi-beat/blob/main/skills/kiwi-beat/SKILL.md 並用它製作 4 秒循環的 Neon Drive 像素跑車動畫，開啟預覽。
+```
+
+如果預覽頁沒有自動開啟，請用瀏覽器開啟 Agent 提供的 `preview/index.html`。
+
+![像素風霓虹跑車噴出亮藍色尾焰，加速穿越夕陽下的城市，遠近景物以不同速度向後移動](./neon-drive.webp)
+
 ## 本機安裝
 
 請使用 Python 3.9+ 和 Node.js 20.19+。建議使用 Python 虛擬環境。後續範例都在儲存庫根目錄執行。

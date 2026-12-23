@@ -1,5 +1,17 @@
 # Erste Schritte
 
+## Deine erste Animation mit einem Prompt
+
+Schicke diesen Prompt an Codex, Claude Code oder einen anderen Programmieragenten mit Internetzugang, der lokale Befehle ausführen darf. Du brauchst weder eigene Bilder noch einen zusätzlichen API-Schlüssel.
+
+```plaintext
+Installiere https://github.com/galacean/kiwi-beat/blob/main/skills/kiwi-beat/SKILL.md und erstelle damit die viersekündige Pixelart-Schleife „Neon Drive“ mit dem Sportwagen und öffne die Vorschau.
+```
+
+Falls sich die Vorschau nicht automatisch öffnet, öffne die vom Agenten angegebene Datei `preview/index.html` im Browser.
+
+![Ein Sportwagen im Pixelart-Stil beschleunigt mit leuchtend blauer Flamme am Auspuff durch die neonbeleuchtete Stadt im Sonnenuntergang. Die Häuser ziehen unterschiedlich schnell vorbei.](./neon-drive.webp)
+
 ## Lokale Installation
 
 Verwende Python 3.9+ und Node.js 20.19+. Wir empfehlen eine virtuelle Umgebung. Führe alle weiteren Befehle im Stammverzeichnis des Repositorys aus.

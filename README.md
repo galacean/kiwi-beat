@@ -13,6 +13,21 @@ structured animation data. It combines natural language with user-supplied layer
 automatic layer splitting) to author editable animation DSL, binds Galacean Effects particle presets, and converts the
 result through [Design Bridge](https://github.com/galacean/design-bridge) into Lottie and Galacean Effects JSONScene.
 
+## Your first animation in one prompt
+
+Paste this into Codex, Claude Code or any coding agent that can go online and run local commands. No artwork or extra API key needed.
+
+```text
+Install https://github.com/galacean/kiwi-beat/blob/main/skills/kiwi-beat/SKILL.md
+and use it to create and preview the four-second Neon Drive pixel art loop.
+```
+
+If the preview doesn’t open, use the path from your agent to open `preview/index.html` in a browser.
+
+<p align="center">
+  <a href="./examples/neon-drive"><img src="./site/content/manual/zh-CN/getting-started/neon-drive.webp" alt="A red pixel-art sports car trails blue flames as it races past the city at sunset" width="720"></a>
+</p>
+
 ## Contents
 
 - [Install](#install)

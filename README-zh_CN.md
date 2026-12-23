@@ -11,6 +11,21 @@
 KiwiBeat 是一个用于生成、校验和编辑结构化动效数据的 AI 动效 Agent（提供 Python CLI 与 Agent Skill）。它支持结合自然语言、用户提供的独立图层素材或单张静态图片（自动拆层）生成可编辑动效 DSL，内置几何与语法校验纠错、粒子预设绑定及局部定向换图编辑，并通过
 [Design Bridge](https://github.com/galacean/design-bridge) 生成 Lottie 与 Galacean Effects JSONScene。
 
+## 一句话安装技能并生成动效
+
+把下面这句话发给 Codex、Claude Code 或其他能联网并执行本地命令的 Agent。无需准备素材或另配模型密钥。
+
+```text
+请安装 https://github.com/galacean/kiwi-beat/blob/main/skills/kiwi-beat/SKILL.md
+并用它生成 4 秒循环的 Neon Drive 像素跑车动画，打开预览。
+```
+
+如果预览没有自动打开，用浏览器打开 Agent 返回的 `preview/index.html`。
+
+<p align="center">
+  <a href="./examples/neon-drive"><img src="./site/content/manual/zh-CN/getting-started/neon-drive.webp" alt="红色像素跑车喷出蓝色尾焰，沿着落日下的城市高架加速" width="720"></a>
+</p>
+
 ## 目录
 
 - [安装](#安装)
